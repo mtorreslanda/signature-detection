@@ -1,0 +1,10 @@
+torch
+transformers>=4.45
+pypdfium2
+safetensors
+pandas
+pillow
+numpy
+tqdm
+ipywidgets
+jupyterlab
